@@ -1,5 +1,7 @@
 # Customer Churn Prediction Dashboard
 
+**🔗 Live Demo:** [arpita-churn-prediction.streamlit.app](https://arpita-churn-prediction.streamlit.app)
+
 An end-to-end machine learning project that predicts customer churn risk for a telecom company and surfaces the key drivers behind it, wrapped in an interactive Streamlit dashboard.
 
 ## Business Problem
@@ -45,6 +47,7 @@ Built with Streamlit, the dashboard allows a user to:
 - Input a hypothetical customer's tenure, charges, contract type, internet service, and billing preference
 - See a live churn probability and prediction
 - View the top features driving churn predictions overall
+- **Try it live:** [arpita-churn-prediction.streamlit.app](https://arpita-churn-prediction.streamlit.app)
 
 ## Tech Stack
 
@@ -74,4 +77,5 @@ streamlit run app.py
 
 - Address class imbalance with techniques like SMOTE or class weighting to improve churn recall
 - Add SHAP values for individual-level prediction explanations
-- Deploy the dashboard publicly (e.g., Streamlit Community Cloud)
+- Deploy the dashboard publicly
+- ✅ Done — see live demo link above
